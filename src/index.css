@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+
+/* small global reset */
+html, body, #root { height: 100%; }
+body { @apply bg-slate-50 font-sans text-sm; }
+.reactflow-wrapper, .react-flow { height: 100%; width: 100%; }
